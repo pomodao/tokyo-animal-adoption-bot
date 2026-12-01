@@ -1,8 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T03:52:51.348Z",
+  "updatedAt": "2026-12-01T05:18:28.718Z",
   "data": {
     "animals": [
+      {
+        "id": "26ネ27",
+        "name": "たま",
+        "category": "cat",
+        "branch": "本所",
+        "detailUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/detail/8843",
+        "sourceUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/cat",
+        "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b0d23790c9ae.jpg",
+        "firstSeenAt": "2026-12-01T05:18:28.718Z"
+      },
       {
         "id": "26ネ24",
         "name": "しずか",

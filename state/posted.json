@@ -363,6 +363,16 @@
           }
         }
       },
+      "26ネ28": {
+        "detectedAt": "2026-12-03T01:17:08.135Z",
+        "platforms": {
+          "bluesky": {
+            "postedAt": "2026-12-03T01:17:11.714Z",
+            "remoteId": "at://did:plc:uf2o6d7eyltwlicdv2koietb/app.bsky.feed.post/3n3q44hdsin2u",
+            "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b0fc1795b824.JPG"
+          }
+        }
+      },
       "26ネ4": {
         "detectedAt": "2026-06-10T12:13:32.228Z",
         "platforms": {

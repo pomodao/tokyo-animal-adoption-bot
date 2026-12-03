@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T05:18:28.718Z",
+  "updatedAt": "2026-12-03T01:17:06.058Z",
   "data": {
     "animals": [
       {
@@ -12,6 +12,16 @@
         "sourceUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/cat",
         "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b0d23790c9ae.jpg",
         "firstSeenAt": "2026-12-01T05:18:28.718Z"
+      },
+      {
+        "id": "26ネ28",
+        "name": "らん",
+        "category": "cat",
+        "branch": "本所",
+        "detailUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/detail/8846",
+        "sourceUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/cat",
+        "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b0fc1795b824.JPG",
+        "firstSeenAt": "2026-12-03T01:17:06.058Z"
       },
       {
         "id": "26ネ24",

@@ -173,6 +173,26 @@
           }
         }
       },
+      "26F54": {
+        "detectedAt": "2026-12-17T12:03:38.512Z",
+        "platforms": {
+          "bluesky": {
+            "postedAt": "2026-12-17T12:03:42.301Z",
+            "remoteId": "at://did:plc:uf2o6d7eyltwlicdv2koietb/app.bsky.feed.post/3n4ugrfmhoh2q",
+            "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b238cf67b6f6.jpg"
+          }
+        }
+      },
+      "26F55": {
+        "detectedAt": "2026-12-17T12:03:42.302Z",
+        "platforms": {
+          "bluesky": {
+            "postedAt": "2026-12-17T12:03:44.974Z",
+            "remoteId": "at://did:plc:uf2o6d7eyltwlicdv2koietb/app.bsky.feed.post/3n4ugri3wmy2w",
+            "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b2390f4e6cb8.jpg"
+          }
+        }
+      },
       "26N2": {
         "detectedAt": "2026-07-15T01:21:11.996Z",
         "platforms": {

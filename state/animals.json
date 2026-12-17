@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T01:17:06.058Z",
+  "updatedAt": "2026-12-17T12:03:36.434Z",
   "data": {
     "animals": [
       {
@@ -32,6 +32,26 @@
         "sourceUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/cat",
         "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b06361cdf480.jpg",
         "firstSeenAt": "2026-11-24T07:32:08.048Z"
+      },
+      {
+        "id": "26F55",
+        "name": "ポキ",
+        "category": "cat",
+        "branch": "本所",
+        "detailUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/detail/8852",
+        "sourceUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/cat",
+        "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b2390f4e6cb8.jpg",
+        "firstSeenAt": "2026-12-17T12:03:36.434Z"
+      },
+      {
+        "id": "26F54",
+        "name": "ピキ",
+        "category": "cat",
+        "branch": "本所",
+        "detailUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/detail/8850",
+        "sourceUrl": "https://shuyojoho.metro.tokyo.lg.jp/generals/cat",
+        "imageUrl": "https://shuyojoho.metro.tokyo.lg.jp/img/upload/6b238cf67b6f6.jpg",
+        "firstSeenAt": "2026-12-17T12:03:36.434Z"
       },
       {
         "id": "26N6",

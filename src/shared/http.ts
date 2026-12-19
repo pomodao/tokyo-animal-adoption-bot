@@ -27,11 +27,11 @@ export async function fetchText(url: string, options: FetchOptions): Promise<str
 }
 
 /**
- * 画像などのバイナリを取得し、サイズ制限も同時に検証する。
+ * 画像などのバイナリを取得する。
  */
 export async function fetchBytes(
   url: string,
-  options: FetchOptions & { maxBytes: number },
+  options: FetchOptions,
 ): Promise<{ bytes: Buffer; contentType: string }> {
   const response = await fetch(url, {
     headers: {
@@ -47,10 +47,6 @@ export async function fetchBytes(
 
   const arrayBuffer = await response.arrayBuffer();
   const bytes = Buffer.from(arrayBuffer);
-
-  if (bytes.byteLength > options.maxBytes) {
-    throw new Error(`Image too large: ${bytes.byteLength} bytes for ${url}`);
-  }
 
   return {
     bytes,
